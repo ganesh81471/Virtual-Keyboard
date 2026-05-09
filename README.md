@@ -1,6 +1,6 @@
 # ✋ Virtual Air Keyboard
 
-Type in mid-air using just your webcam. No physical keyboard needed — hover your index finger over a key and pinch to press it.
+Type in mid-air using just your webcam. No physical keyboard needed hover your index finger over a key and pinch to press it.
 
 ---
 
